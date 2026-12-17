@@ -1,0 +1,19 @@
+---
+layout: page
+---
+
+{% assign language = page.lang | default: 'en' %}
+{% assign strings = site.data.languages[language] %}
+<div class="about-layout">
+  <div class="about-photos">
+    <img src="{{ '/images/about/cornell.jpg' | relative_url }}" width="1280" height="719"
+         alt="{{ strings.about_cornell_alt | escape }}">
+    <img src="{{ '/images/about/colombia-delegation.jpg' | relative_url }}" width="1280" height="960"
+         alt="{{ strings.about_delegation_alt | escape }}" loading="lazy">
+    <img src="{{ '/images/about/geneva.jpg' | relative_url }}" width="1200" height="1600"
+         alt="{{ strings.about_geneva_alt | escape }}" loading="lazy">
+  </div>
+  <div class="about-bio">
+    {{ content }}
+  </div>
+</div>

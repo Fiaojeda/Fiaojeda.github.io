@@ -1,5 +1,6 @@
 ---
 title: "Trips & Journeys"
+archived: true
 featured: true
 weight: 2
 ---

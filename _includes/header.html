@@ -1,13 +1,55 @@
-<div class='header'>
-  <div class="container">
-    <div class="logo">
-      {{ site.baseurl }}
-      <a href="{{ site.baseurl }}"><img width="{{ site.logo.desktop_width }}" height="{{ site.logo.desktop_height }}" alt="{{ site.title }}" src="{{ site.logo.desktop | relative_url }}" /></a>
-    </div>
-    <div class="logo-mobile">
-      <a href="{{ site.baseurl }}"><img width="{{ site.logo.mobile_width }}" height="{{ site.logo.mobile_height }}" alt="{{ site.title }}" src="{{ site.logo.mobile | relative_url }}" /></a>
-    </div>
-    {% include main-menu.html %}
-    {% include hamburger.html %}
-  </div>
-</div>
+<header id="site-nav">
+  <nav aria-label="{{ strings.main_navigation }}">
+    <a href="#main-content">{{ strings.skip }}</a>
+    <ul>
+      {% assign home = '/' %}
+      {% assign topics = '/services/' %}
+      {% if language == 'es' %}
+        {% assign home = spanish_routes[home] %}
+        {% assign topics = spanish_routes[topics] %}
+      {% endif %}
+      <li id="home">
+        <a href="{{ home | relative_url }}"{% if page.url == home %} class="active" aria-current="page"{% endif %}>
+          <i class="icon" aria-hidden="true"></i>{{ site.title | escape }}
+        </a>
+      </li>
+      <li class="divider" aria-hidden="true"></li>
+      {% assign navigation = site.data.menus.main | sort: 'weight' %}
+      {% for item in navigation %}
+        {% unless item.url == '/' %}
+          {% assign menu_url = item.url %}
+          {% if language == 'es' %}
+            {% assign menu_url = spanish_routes[item.url] | default: item.url %}
+          {% endif %}
+          <li><a href="{{ menu_url | relative_url }}"{% if page.url == menu_url %} class="active" aria-current="page"{% endif %}>{{ strings.menu[item.name] | default: item.name | escape }}</a></li>
+        {% endunless %}
+      {% endfor %}
+      <li><a href="{{ topics | relative_url }}"{% if page.url == topics %} class="active" aria-current="page"{% endif %}>{{ strings.topics }}</a></li>
+    </ul>
+    <ul class="nav-actions">
+      <li id="theme-switcher">
+        <details class="closable">
+          <summary class="circle" aria-label="{{ strings.theme }}" title="{{ strings.theme }}"><i class="icon" aria-hidden="true"></i></summary>
+          <ul aria-label="{{ strings.theme }}">
+            {% assign themes = 'light,dark,system' | split: ',' %}
+            {% for theme in themes %}
+            <li><button type="button" class="circle" id="theme-{{ theme }}" aria-label="{{ strings[theme] }}" title="{{ strings[theme] }}"><i class="icon" aria-hidden="true"></i></button></li>
+            {% endfor %}
+          </ul>
+        </details>
+      </li>
+      <li id="language-switcher">
+        <details class="closable">
+          <summary aria-label="{{ strings.language }}: {{ language | upcase }}">{{ language | upcase }}</summary>
+          <ul>
+            {% if language == 'es' %}
+            <li><a href="{{ english_url | relative_url }}" lang="en" hreflang="en" aria-label="English">EN</a></li>
+            {% else %}
+            <li><a href="{{ spanish_url | default: '/es/' | relative_url }}" lang="es" hreflang="es" aria-label="{% if spanish_url %}Español{% else %}Español, inicio{% endif %}">ES</a></li>
+            {% endif %}
+          </ul>
+        </details>
+      </li>
+    </ul>
+  </nav>
+</header>

@@ -13,7 +13,7 @@ categories:
   - politics
 ---
 
-#### Sofía Barreto Ojeda and Sebastián Cotes Ontibón
+#### Sofía Barreto Ojeda
 
 ##### April 28, 2022
 

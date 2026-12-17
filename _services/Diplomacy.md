@@ -1,5 +1,6 @@
 ---
 title: "Diplomacy"
+archived: true
 description:
 permalink: "/diplomacy/"
 featured: true

@@ -1,0 +1,11 @@
+<ul class="topic-list">
+  {% for item in include.items %}
+  {% assign topic_url = item.url | replace_first: '//', '/' %}
+  {% assign topic_title = item.title %}
+  {% if page.lang == 'es' %}
+    {% assign topic_url = site.data.languages.spanish_routes[topic_url] | default: topic_url %}
+    {% assign topic_title = site.data.languages.es.topic_titles[item.title] | default: item.title %}
+  {% endif %}
+  <li><a href="{{ topic_url | relative_url }}">{{ topic_title | escape }}</a></li>
+  {% endfor %}
+</ul>

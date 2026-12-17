@@ -2,9 +2,6 @@ main:
   - name: "Home"
     url: "/"
     weight: 2
-  - name: "Comparative politics"
-    url: "/comparative-politics/"
-    weight: 3
   - name: "Blog"
     url: "/blog/"
     weight: 4

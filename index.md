@@ -1,17 +1,5 @@
 ---
-title: The Sof Power
+title: The Sof-power
 layout: home
-description:
-intro_image: "/images/illustrations/maar_picasso.jpg"
-intro_image_absolute: false
-intro_image_hide_on_mobile: true
-show_call_box: true
+description: Writing by Sofía Barreto on political science, diplomacy, and public health.
 ---
-
-# The Sof-power <br>
-
-<img src='/images/AR_flag.png' width=88 aligned=center>
-<img src='/images/CO_flag.png' width=90 aligned=center>
-<img src='/images/CA/CANADA.png' width=120 aligned=center>
-
-<br>

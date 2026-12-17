@@ -1,0 +1,80 @@
+spanish_routes:
+  "/": /es/
+  "/blog/": /es/blog/
+  "/about/": /es/acerca-de/
+  "/services/": /es/temas/
+  "/contact/": /es/contacto/
+  "/comparative-politics/": /es/politica-comparada/
+  "/phealth/": /es/salud-publica/
+en:
+  main_navigation: Main navigation
+  skip: Skip to main content
+  footer_navigation: Footer navigation
+  language: Language
+  theme: Color theme
+  light: Light theme
+  dark: Dark theme
+  system: System theme
+  topics: Topics
+  explore: Explore the site
+  public_health: Public Health
+  dashboard: HPAI Dashboard
+  dashboard_alt: Dashboard map of reported HPAI cases by U.S. state
+  report_preview: HOPE Program report preview
+  hope: HOPE Program
+  politics: Politics
+  comparative: Comparative Politics
+  dissertations: Dissertations
+  dissertations_alt: Goldwin Smith Hall and the statue of Andrew Dickson White at Cornell
+  world_map: World map
+  archive: Archive
+  about_cornell_alt: Sofía at a research poster session at Cornell
+  about_delegation_alt: Sofía at the Colombia delegation desk
+  about_geneva_alt: Sofía on the avenue of flags in Geneva
+  comparisons: Comparisons
+  compare_intro: Compare political systems across countries.
+  more_politics: More about political systems
+  venezuela: Transition to democracy in Venezuela
+  scotland: Is Scotland going to call a referendum for independence?
+es:
+  main_navigation: Navegación principal
+  skip: Ir al contenido principal
+  footer_navigation: Navegación del pie de página
+  language: Idioma
+  theme: Tema de color
+  light: Tema claro
+  dark: Tema oscuro
+  system: Tema del sistema
+  topics: Temas
+  explore: Explora el sitio
+  public_health: Salud pública
+  dashboard: Panel de influenza aviar (IAAP)
+  dashboard_alt: Mapa de casos notificados de influenza aviar por estado en Estados Unidos
+  report_preview: Vista previa del informe del programa HOPE
+  hope: Programa HOPE
+  politics: Política
+  comparative: Política comparada
+  dissertations: Disertaciones
+  dissertations_alt: Goldwin Smith Hall y la estatua de Andrew Dickson White en Cornell
+  world_map: Mapa del mundo
+  archive: Archivo
+  about_cornell_alt: Sofía en una sesión de pósteres de investigación en Cornell
+  about_delegation_alt: Sofía en la mesa de la delegación de Colombia
+  about_geneva_alt: Sofía en la avenida de las banderas en Ginebra
+  comparisons: Comparaciones
+  compare_intro: Compara los sistemas políticos de distintos países.
+  more_politics: Más sobre sistemas políticos
+  venezuela: Transición a la democracia en Venezuela
+  scotland: ¿Convocará Escocia un referéndum de independencia?
+  menu:
+    Blog: Blog
+    About: Sobre mí
+    More: Inicio
+    Contact: Contacto
+  topic_titles:
+    Blog: Blog
+    Public Health: Salud pública
+    Comparative Politics: Política comparada
+    Diplomacy: Diplomacia
+    Trips & Journeys: Viajes y recorridos
+    Government Systems: Sistemas de gobierno

@@ -1,19 +1,18 @@
-<div class="footer">
-  <div class="container">
-    <div class="row">
-      <div class="col-12">
-        <div class="footer-inner">
-          <h2 class="footer-title">{{site.title}}</h2>
-          <ul>
-            {% assign footermenu = site.data.menus.footer | sort: 'weight'  %}
-            {% for item in footermenu %}
-            <li class="{% if item.url == page.url %}active{% endif %}">
-              <a href="{{ item.url | relative_url }}">{{ item.name }}</a>
-            </li>
-            {% endfor %}
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+<footer id="site-footer">
+  <nav aria-label="{{ strings.footer_navigation }}">
+    <ul>
+      {% assign footermenu = site.data.menus.footer | sort: 'weight' %}
+      {% for item in footermenu %}
+      {% assign footer_url = item.url %}
+      {% if language == 'es' %}
+        {% assign footer_url = spanish_routes[item.url] | default: item.url %}
+      {% endif %}
+      <li><a href="{{ footer_url | relative_url }}">{{ strings.menu[item.name] | default: item.name | escape }}</a></li>
+      {% endfor %}
+      {% for profile in site.data.social %}
+      <li><a href="{{ profile.link | escape }}">{{ profile.name | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <div><small><a href="https://github.com/jhq223/xuan">{% if language == 'es' %}Tema Xuan{% else %}Xuan theme{% endif %}</a></small></div>
+</footer>

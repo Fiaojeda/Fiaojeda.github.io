@@ -3,7 +3,8 @@
     "title": "My Academic Carreer Path",
     "description": "Follow with me this amazing journey.",
     "image": {
-      "url": "images/features/noun_branding_1885335.svg",
+      "images}/features/noun_branding_1885335.svg",
+      "url":,
       "width": 80,
       "height": 80
     }
@@ -11,9 +12,8 @@
   {
     "title": "Politics and history",
     "description": "Facts to discuss.",
-    "permalink" : "/politics-and-history",
-    "image": {
-      "url": "images/features/noun_The Process_1885341.svg",
+    "permalink" : "politics_and_diplomacy/",
+    "image": {"images/features/noun_The Process_1885341.svg",
       "width": 80,
       "height": 80
     }

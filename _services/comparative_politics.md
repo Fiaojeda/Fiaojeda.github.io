@@ -4,7 +4,7 @@ layout: teams
 description: teams
 permalink: "/comparative-politics/"
 featured: true
-weight: 3
+weight: 6
 intro_image_absolute: true
 intro_image_hide_on_mobile: false
 ---
