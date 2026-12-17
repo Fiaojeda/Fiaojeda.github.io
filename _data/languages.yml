@@ -5,6 +5,7 @@ spanish_routes:
   "/services/": /es/temas/
   "/contact/": /es/contacto/
   "/comparative-politics/": /es/politica-comparada/
+  "/diplomacy/": /es/diplomacia/
   "/phealth/": /es/salud-publica/
 en:
   main_navigation: Main navigation
@@ -17,6 +18,16 @@ en:
   system: System theme
   topics: Topics
   explore: Explore the site
+  section_navigation: On this page
+  sections: { intro: Intro, health: About Health, writing: Blog, topics: Topics, about: About Me, contact: Contact }
+  home_bio: I’m Sofía Barreto-Ojeda, a public health researcher from Bogotá. My work brings together infectious disease epidemiology and international health policy.
+  read_bio: Read my bio
+  contact_links: More ways to connect
+  written_by: By
+  from_the_blog: From the blog
+  about_health: About Health
+  more_health_work: Explore Public Health
+  more_posts: Browse all posts
   public_health: Public Health
   dashboard: HPAI Dashboard
   dashboard_alt: Dashboard map of reported HPAI cases by U.S. state
@@ -24,8 +35,8 @@ en:
   hope: HOPE Program
   politics: Politics
   comparative: Comparative Politics
-  dissertations: Dissertations
-  dissertations_alt: Goldwin Smith Hall and the statue of Andrew Dickson White at Cornell
+  diplomacy: Diplomacy
+  cornell_hall_alt: Goldwin Smith Hall at Cornell University
   world_map: World map
   archive: Archive
   about_cornell_alt: Sofía at a research poster session at Cornell
@@ -47,6 +58,17 @@ es:
   system: Tema del sistema
   topics: Temas
   explore: Explora el sitio
+  section_navigation: En esta página
+  sections: { intro: Inicio, health: Sobre salud, writing: Blog, topics: Temas, about: Sobre mí, contact: Contacto }
+  home_bio: Soy Sofía Barreto-Ojeda, investigadora en salud pública de Bogotá. Mi trabajo reúne la epidemiología de las enfermedades infecciosas y la política sanitaria internacional.
+  read_bio: Leer mi biografía
+  contact_links: Más formas de contacto
+  written_by: Por
+  from_the_blog: Del blog
+  about_health: Sobre salud
+  more_health_work: Explorar Salud pública
+  more_posts: Ver todas las publicaciones
+  months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
   public_health: Salud pública
   dashboard: Panel de influenza aviar (IAAP)
   dashboard_alt: Mapa de casos notificados de influenza aviar por estado en Estados Unidos
@@ -54,8 +76,8 @@ es:
   hope: Programa HOPE
   politics: Política
   comparative: Política comparada
-  dissertations: Disertaciones
-  dissertations_alt: Goldwin Smith Hall y la estatua de Andrew Dickson White en Cornell
+  diplomacy: Diplomacia
+  cornell_hall_alt: Goldwin Smith Hall en la Universidad de Cornell
   world_map: Mapa del mundo
   archive: Archivo
   about_cornell_alt: Sofía en una sesión de pósteres de investigación en Cornell

@@ -1,0 +1,17 @@
+---
+layout: page
+---
+
+{% assign language = page.lang | default: 'en' %}
+{{ content }}
+{% for group in site.data.public_health %}
+<section aria-labelledby="{{ group.id }}">
+  <h2 id="{{ group.id }}">{{ group.title[language] | escape }}</h2>
+  {% if group.context %}<p>{{ group.context[language] | escape }}</p>{% endif %}
+  <ul>
+    {% for item in group.entries %}
+    <li><a href="{{ item.url | escape }}">{{ item.title[language] | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

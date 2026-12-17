@@ -5,23 +5,63 @@ layout: default
 {% assign language = page.lang | default: 'en' %}
 {% assign strings = site.data.languages[language] %}
 {% assign politics_url = '/comparative-politics/' %}
-{% assign dissertations_url = '/blog/' %}
+{% assign diplomacy_url = '/diplomacy/' %}
+{% assign blog_url = '/blog/' %}
+{% assign about_url = '/about/' %}
+{% assign public_health_url = '/phealth/' %}
+{% assign contact_url = '/contact/' %}
 {% if language == 'es' %}
   {% assign politics_url = site.data.languages.spanish_routes[politics_url] %}
-  {% assign dissertations_url = site.data.languages.spanish_routes[dissertations_url] %}
+  {% assign diplomacy_url = site.data.languages.spanish_routes[diplomacy_url] %}
+  {% assign blog_url = site.data.languages.spanish_routes[blog_url] %}
+  {% assign about_url = site.data.languages.spanish_routes[about_url] %}
+  {% assign public_health_url = site.data.languages.spanish_routes[public_health_url] %}
+  {% assign contact_url = site.data.languages.spanish_routes[contact_url] %}
 {% endif %}
-<article class="prose">
-  <header class="page-heading">
-    <h1>{{ page.title | escape }}</h1>
+<article class="prose" id="home-intro" aria-labelledby="home-intro-heading">
+  <header class="page-heading home-intro">
+    <h1 id="home-intro-heading">{{ page.title | escape }}</h1>
+    <p class="home-byline">{{ strings.written_by }} <a href="{{ about_url | relative_url }}">Sofía Barreto-Ojeda</a></p>
     <p>{{ page.description | escape }}</p>
   </header>
   {{ content }}
 </article>
-<section aria-labelledby="home-topics">
-  <h2 id="home-topics">{{ strings.explore }}</h2>
+<section class="home-writing" id="home-health" aria-labelledby="home-health-heading">
+  <h2 id="home-health-heading">{{ strings.about_health }}</h2>
+  <ul>
+    {% for group in site.data.public_health %}
+      {% assign featured_work = group.entries | where: 'featured', true %}
+      {% for work in featured_work %}
+      <li><a href="{{ work.url | escape }}">{{ work.featured_title[language] | default: work.title[language] | escape }}</a></li>
+      {% endfor %}
+    {% endfor %}
+  </ul>
+  <a class="home-writing-link" href="{{ public_health_url | relative_url }}">{{ strings.more_health_work }}</a>
+</section>
+<section class="home-writing" id="home-writing" aria-labelledby="home-writing-heading">
+  <h2 id="home-writing-heading">{{ strings.from_the_blog }}</h2>
+  <ul>
+    {% for article in site.data.featured_writing %}
+    <li>
+      <a href="{{ article.url | relative_url }}" lang="{{ article.lang }}">{{ article.title | escape }}</a>
+      <time datetime="{{ article.date }}">
+        {% if language == 'es' %}
+          {% assign month = article.date | date: '%m' | minus: 1 %}
+          {{ article.date | date: '%-d' }} de {{ strings.months[month] }} de {{ article.date | date: '%Y' }}
+        {% else %}
+          {{ article.date | date: '%-d %B %Y' }}
+        {% endif %}
+      </time>
+    </li>
+    {% endfor %}
+  </ul>
+  <a class="home-writing-link" href="{{ blog_url | relative_url }}">{{ strings.more_posts }}</a>
+</section>
+<section id="home-topics" aria-labelledby="home-topics-heading">
+  <h2 id="home-topics-heading">{{ strings.explore }}</h2>
   <div class="topic-groups">
     <section class="topic-group" aria-labelledby="public-health-topics">
-      <h3 id="public-health-topics">{{ strings.public_health }}</h3>
+      <h3 id="public-health-topics"><a class="topic-heading-link" href="{{ public_health_url | relative_url }}">{{ strings.public_health }}</a></h3>
       <ul>
         <li>
           <img class="topic-preview" src="{{ '/images/projects/hpai-dashboard.png' | relative_url }}"
@@ -43,11 +83,21 @@ layout: default
           <a href="{{ politics_url | relative_url }}">{{ strings.comparative }}</a>
         </li>
         <li>
-          <a href="{{ dissertations_url | relative_url }}#disertaciones">{{ strings.dissertations }}</a>
           <img class="topic-preview topic-preview-photo" src="{{ '/images/projects/goldwin-smith-hall.jpg' | relative_url }}"
-               alt="{{ strings.dissertations_alt | escape }}" loading="lazy">
+               alt="{{ strings.cornell_hall_alt | escape }}" loading="lazy" width="1100" height="825">
+          <a href="{{ diplomacy_url | relative_url }}">{{ strings.diplomacy }}</a>
         </li>
       </ul>
     </section>
   </div>
+</section>
+<section class="home-writing" id="home-about" aria-labelledby="home-about-heading">
+  <h2 id="home-about-heading">{{ strings.sections.about }}</h2>
+  <p>{{ strings.home_bio | escape }}</p>
+  <a class="home-writing-link" href="{{ about_url | relative_url }}">{{ strings.read_bio }}</a>
+</section>
+<section class="home-writing" id="home-contact" aria-labelledby="home-contact-heading">
+  <h2 id="home-contact-heading">{{ strings.sections.contact }}</h2>
+  <p><a href="mailto:{{ site.data.contact.email | escape }}">{{ site.data.contact.email | escape }}</a></p>
+  <a class="home-writing-link" href="{{ contact_url | relative_url }}">{{ strings.contact_links }}</a>
 </section>

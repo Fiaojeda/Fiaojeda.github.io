@@ -1,5 +1,5 @@
 ---
-title: The Sof-power
+title: Sophos
 layout: home
-description: Writing by Sofía Barreto on political science, diplomacy, and public health.
+description: On infectious diseases, ecology, international health governance & Affairs.
 ---

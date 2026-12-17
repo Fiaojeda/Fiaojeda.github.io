@@ -1,0 +1,4 @@
+{% assign section_keys = 'intro,health,writing,topics,about,contact' | split: ',' %}
+{% for key in section_keys %}
+<li><a data-home-section href="#home-{{ key }}"{% if forloop.first %} aria-current="location"{% endif %}>{{ strings.sections[key] | escape }}</a></li>
+{% endfor %}

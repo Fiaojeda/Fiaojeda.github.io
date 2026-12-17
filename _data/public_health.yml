@@ -1,0 +1,33 @@
+- id: projects
+  title: { en: Projects, es: Proyectos }
+  entries:
+    - title: { en: HPAI Dashboard, es: Panel de influenza aviar (IAAP) }
+      url: https://seballanos.shinyapps.io/Dashboard/
+      featured: true
+    - title: { en: HOPE Program, es: Programa HOPE }
+      url: https://sites.google.com/cornell.edu/sofiabarreto-ojeda/home#h.g2m6a7b3zc1n_l
+- id: papers
+  title: { en: Papers, es: Trabajos académicos }
+  context:
+    en: A comparison of the United States and Switzerland.
+    es: Una comparación entre Estados Unidos y Suiza.
+  entries:
+    - title: { en: Regulatory Systems, es: Sistemas regulatorios }
+      url: https://drive.google.com/open?id=1ENjKG4t0WpaGCiW6Ewuw1cptyWGLETisUFMBznetpM0
+      featured: true
+    - title: { en: Public Health Systems, es: Sistemas de salud pública }
+      url: https://drive.google.com/open?id=1iMBe3Qb-09EJBUWyANLHVNqQOox9S2XNbKyBkKBHDE0
+    - title: { en: Healthcare Systems, es: Sistemas de atención sanitaria }
+      url: https://drive.google.com/open?id=1MDrcEOpPDjrQJz7MRls7xCaP4Qi04LH2SVx7pB_ZjX0
+- id: epi-profiles
+  title: { en: Epi profiles, es: Perfiles epidemiológicos }
+  context:
+    en: Hepatitis B in Florida.
+    es: Hepatitis B en Florida.
+  entries:
+    - title: { en: Summary report, es: Informe resumido }
+      url: https://drive.google.com/open?id=1yinr1PSSgjve_0OIOo3x0dDu7yFjthDhZoR6ACTwh5s
+      featured: true
+      featured_title: { en: "Epi profile: Hepatitis B in Florida", es: "Perfil epidemiológico: hepatitis B en Florida" }
+    - title: { en: Disease data summary, es: Resumen de datos de la enfermedad }
+      url: https://drive.google.com/open?id=197fd-M3ocb0bcQuuSEmZx5LrV0caZ-jpbhzmV8_roe8

@@ -1,6 +1,6 @@
 ---
 title: "Public Health"
-layout: service
+layout: public-health
 description:
 permalink: "/phealth/"
 featured: true
